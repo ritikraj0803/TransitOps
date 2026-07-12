@@ -71,12 +71,12 @@ npm run dev
 
 ## Demo Accounts
 
-| Role | Email | Password |
-|---|---|---|
-| Fleet Manager | manager@transitops.com | password123 |
-| Driver | driver@transitops.com | password123 |
-| Safety Officer | safety@transitops.com | password123 |
-| Financial Analyst | analyst@transitops.com | password123 |
+| Role | Email | Password | Access |
+|---|---|---|---|
+| Fleet Manager | manager@transitops.com | password123 | Full access to vehicles, maintenance, dashboard |
+| Driver | driver@transitops.com | password123 | Create trips, assign vehicle/driver, view deliveries |
+| Safety Officer | safety@transitops.com | password123 | View/manage driver compliance, license expiry, safety scores |
+| Financial Analyst | analyst@transitops.com | password123 | Read-only access to expenses, fuel, cost & ROI reports |
 
 ## API Endpoints
 
